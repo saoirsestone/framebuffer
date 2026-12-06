@@ -1,6 +1,8 @@
 #include <SDL3/SDL.h> 
 #include "global.h"
 
+#define SDL_HINT_FRAMEBUFFER_ACCELERATION "SDL_FRAMEBUFFER_ACCELERATION"
+
 static SDL_Window *window;
 static SDL_Renderer *renderer;
 static SDL_Texture *texture;

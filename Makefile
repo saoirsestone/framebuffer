@@ -1,3 +1,3 @@
 all:
-	gcc -g main.c -o tri -lSDL3 -lm
+	gcc -g main.c -Ofast -o tri -lSDL3
 	./tri
